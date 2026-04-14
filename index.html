@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tienda Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Mi Tienda</h1>
+    <input type="text" id="buscador" placeholder="Buscar productos...">
+    <div onclick="toggleCarrito()" class="carrito-icono">
+        Carrito: <span id="contador">0</span> | $<span id="total">0</span>
+    </div>
+</header>
+
+<!-- CARRITO -->
+<div id="carritoPanel" class="carrito oculto">
+    <h2>Carrito de Compras</h2>
+    <ul id="listaCarrito"></ul>
+    <h3>Total: $<span id="totalCarrito">0</span></h3>
+
+    <select id="metodoPago">
+        <option value="">Selecciona método de pago</option>
+        <option value="transferencia">Transferencia</option>
+        <option value="efectivo">Efectivo</option>
+        <option value="movil">Pago móvil</option>
+    </select>
+
+    <button onclick="pagar()">Pagar</button>
+    <p id="mensajePago"></p>
+</div>
+
+<main>
+    <div id="productos" class="productos"></div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

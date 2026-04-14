@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+}
+
+/* Header */
+header {
+    background: #1f2937;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#buscador {
+    padding: 8px;
+    border-radius: 5px;
+    border: none;
+}
+
+.carrito-icono {
+    cursor: pointer;
+}
+
+/* Productos */
+.productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.producto {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+.producto img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.producto h3 {
+    margin: 10px 0;
+}
+
+.producto p {
+    font-size: 14px;
+    color: #555;
+}
+
+button {
+    margin-top: 10px;
+    padding: 8px;
+    border: none;
+    background: #2563eb;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Carrito */
+.carrito {
+    position: fixed;
+    right: 0;
+    top: 0;
+    width: 300px;
+    height: 100%;
+    background: white;
+    padding: 20px;
+    overflow-y: auto;
+    box-shadow: -5px 0 10px rgba(0,0,0,0.2);
+}
+
+.oculto {
+    display: none;
+}
+
+/* Pago */
+select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 10px;
+}
+
+.carrito button {
+    width: 100%;
+    background: #16a34a;
+}
+
+#mensajePago {
+    margin-top: 10px;
+    font-weight: bold;
+}
